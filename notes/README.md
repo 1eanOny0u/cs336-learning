@@ -18,3 +18,4 @@
 | Day 3 | 分词，第 1 讲结束 | [分词](2026/day03-分词.md) |
 | Day 4 | `lecture_02.py` 到 `tensors_on_gpus` | [张量与数值精度](2026/day04-张量与数值精度.md) |
 | Day 5 | `lecture_02.py`：`tensor_einops` 到 `tensor_operations_flops` | [einops 与 FLOPs](2026/day05-einops与FLOPs.md) |
+| Day 6 | `lecture_02.py`：`arithmetic_intensity` 到 `roofline_plots` | [算术强度与 roofline](2026/day06-算术强度与roofline.md) |
