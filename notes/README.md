@@ -21,3 +21,4 @@
 | Day 6 | `lecture_02.py`：`arithmetic_intensity` 到 `roofline_plots` | [算术强度与 roofline](2026/day06-算术强度与roofline.md) |
 | Day 7 | `lecture_02.py`：`deep_network`、`gradients_basics` 到 `gradients_flops` | [网络与梯度 FLOPs](2026/day07-网络与梯度FLOPs.md) |
 | Day 8 | `lecture_02.py`：`optimizer`、AdaGrad 到 `train_loop` | [优化器与训练步](2026/day08-优化器与训练步.md) |
+| Day 9 | `lecture_02.py`：`gradient_accumulation`、`activation_checkpointing` 到 Summary | [梯度累积与激活检查点](2026/day09-梯度累积与激活检查点.md) |
